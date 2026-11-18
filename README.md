@@ -37,7 +37,7 @@ Más información y el manual también en [masoft.es](https://masoft.es/descarga
 | Sistema | Windows 10 u 11 de 64 bits |
 | Permisos | Usuario normal. Como administrador: análisis por tabla NTFS (más rápido), carpetas cerradas visibles y la limpieza de Windows. |
 | Unidades | NTFS, FAT32, exFAT, ReFS y de red. La lectura por tabla solo en NTFS local; el resto, carpeta a carpeta. |
-| Instalación | Instalador para tu usuario, sin permisos de administrador, o ejecutable único que se copia y se abre; Python va dentro. |
+| Instalación | Instalador para tu usuario, sin permisos de administrador, o ejecutable único que se copia y se abre; no hace falta instalar nada más. |
 
 Analizar no cambia nada. Avisa de lo que es de Sistema y protege las carpetas principales; revisa antes de borrar definitivamente.
 

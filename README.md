@@ -43,11 +43,11 @@ Analizar no cambia nada. Avisa de lo que es de Sistema y protege las carpetas pr
 
 ## Descarga y comprobación
 
-En [Releases](https://github.com/MaSoft/MASize/releases/latest) están el instalador (`MASize_Setup_v1.0.5.exe`), el ejecutable único (`MASize_v1.0.5.exe`), sus huellas SHA-256 y el manual. Para comprobar que la descarga está completa, en PowerShell:
+En [Releases](https://github.com/MaSoft/MASize/releases/latest) están el instalador (`MASize_Setup_v1.1.5.exe`), el ejecutable único (`MASize_v1.1.5.exe`), sus huellas SHA-256 y el manual. Para comprobar que la descarga está completa, en PowerShell:
 
 ```powershell
-Get-FileHash .\MASize_Setup_v1.0.5.exe
-Get-FileHash .\MASize_v1.0.5.exe
+Get-FileHash .\MASize_Setup_v1.1.5.exe
+Get-FileHash .\MASize_v1.1.5.exe
 ```
 
 Deben coincidir con `a78eb5c0f98a0066353b81af0b5f92cf63064c74bb11ec866b4937c45d76198e` (instalador) y `fae873a1c5f86ec5cd34248ed6b4093993d68a0ae0fbbe17273cc4ea4b90327b` (ejecutable único).
